@@ -1,0 +1,10 @@
+duckdb==1.4.4
+pandas==3.0.1
+numpy==2.4.2
+matplotlib==3.10.8
+scipy==1.17.1
+scikit-learn==1.8.0
+statsmodels==0.14.6
+plotly==6.6.0
+pyarrow==23.0.1
+ipykernel==7.2.0
